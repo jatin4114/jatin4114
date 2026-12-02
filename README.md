@@ -14,7 +14,7 @@
 
 ```yaml
 name:      Jatin Panghal
-role:      AI/ML Engineer
+role:      AI First Software Developer
 location:  India
 building:
   - LLM infrastructure   # routing, fallback, rate limits, budgets, metering
