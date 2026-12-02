@@ -85,10 +85,4 @@ currently: shipping agent-factory
   <img src="https://streak-stats.demolab.com?user=jatin4114&theme=github-dark-blue&hide_border=true&background=0D1117&ring=22D3EE&fire=22D3EE&currStreakLabel=22D3EE" alt="GitHub streak" />
 </p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/jatin4114/jatin4114/output/snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/jatin4114/jatin4114/output/snake.svg" />
-  <img alt="Contribution snake" src="https://raw.githubusercontent.com/jatin4114/jatin4114/output/snake.svg" />
-</picture>
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:22d3ee,50:0e7490,100:0d1117&height=110&section=footer" width="100%" alt="" />
